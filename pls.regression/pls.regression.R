@@ -3,7 +3,6 @@
 # IG : @olahdatasemarang_
 # Partial Least Squares (PLS) Regression Interface Via NIPALS (Nonlinear Iterative Partial Least Squares) and Singular Value Decomposition (SVD) Use pls.regression (snazzieR) With (In) R Software
 install.packages("snazzieR")
-
 library("snazzieR")
 # Estimate 
 # Partial Least Squares (PLS) Regression Interface Via NIPALS (Nonlinear Iterative Partial Least Squares) and Singular Value Decomposition (SVD) Use pls.regression (snazzieR) With (In) R Software
